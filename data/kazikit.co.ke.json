@@ -8,7 +8,11 @@
   "primary_country": "KE",
   "primary_industry": "Education",
   "description": "KaziKit is a job platform for Kenyan job seekers that sends matched job alerts via WhatsApp on Tuesday and Thursday mornings, and offers tools like a salary checker and AI…",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/kazikit.co.ke.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/kazikit.co.ke.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

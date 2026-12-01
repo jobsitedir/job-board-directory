@@ -8,7 +8,11 @@
   "primary_country": "DE",
   "primary_industry": null,
   "description": "Sachsenjob24.de is a regional job portal for the German state of Saxony, combining online listings with audio job spots on radio and YouTube Music.",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/sachsenjob24.de.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/sachsenjob24.de.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

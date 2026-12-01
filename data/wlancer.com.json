@@ -8,7 +8,11 @@
   "primary_country": "MA",
   "primary_industry": "Government",
   "description": "Wlancer.com lists jobs, freelance missions, and internships in Morocco, the Middle East, and Gulf countries, with search by keyword, location, or category and advanced filters.",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/wlancer.com.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/wlancer.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

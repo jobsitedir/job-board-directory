@@ -8,7 +8,11 @@
   "primary_country": "DE",
   "primary_industry": "Legal",
   "description": "Meinejobs-jura.de is a German job search engine focused on legal (Jura) roles, offering employers paid ad packages with 60-day runtimes and optional custom layouts.",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/meinejobs-jura.de.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/meinejobs-jura.de.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

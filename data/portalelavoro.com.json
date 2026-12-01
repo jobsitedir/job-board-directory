@@ -8,7 +8,11 @@
   "primary_country": "IT",
   "primary_industry": null,
   "description": "Portalelavoro.com is a free Italian job board covering all 20 regions and provinces, with over 500 new ads daily across 20 categories.",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/portalelavoro.com.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/portalelavoro.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

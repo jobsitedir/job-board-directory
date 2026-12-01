@@ -8,7 +8,11 @@
   "primary_country": "TZ",
   "primary_industry": "Non-Profit",
   "description": "Ajiramarket is a Tanzanian job platform by Reliance Solutions Ltd.",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/ajiramarket.co.tz.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/ajiramarket.co.tz.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

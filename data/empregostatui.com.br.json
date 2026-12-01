@@ -8,7 +8,11 @@
   "primary_country": "BR",
   "primary_industry": null,
   "description": "Empregos Tatuí is a free job board for employers to post vacancies in Tatuí/SP and surrounding cities, offering job types such as full-time, internship, and freelance.",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/empregostatui.com.br.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/empregostatui.com.br.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

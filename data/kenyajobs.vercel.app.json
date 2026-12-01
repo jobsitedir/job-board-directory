@@ -8,7 +8,11 @@
   "primary_country": "KE",
   "primary_industry": "Information Technology",
   "description": "KenyaJobs aggregates live listings from 15+ sources for Kenya, East Africa, and remote roles, with no account or CV required for job seekers.",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/kenyajobs.vercel.app.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/kenyajobs.vercel.app.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

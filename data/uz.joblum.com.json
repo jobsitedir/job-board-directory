@@ -8,7 +8,11 @@
   "primary_country": "UZ",
   "primary_industry": "Financial Services>General",
   "description": "Joblum is a job search site for Uzbekistan, listing thousands of vacancies across cities like Tashkent, Samarkand, and Bukhara.",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/uz.joblum.com.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/uz.joblum.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

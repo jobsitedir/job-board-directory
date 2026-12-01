@@ -8,7 +8,11 @@
   "primary_country": "BH",
   "primary_industry": null,
   "description": "The website provides job listings from companies, schools, hospitals, and recruitment sources in Kuwait.",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/bahrain.el7far.com.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/bahrain.el7far.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

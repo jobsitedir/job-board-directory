@@ -8,7 +8,11 @@
   "primary_country": "CA",
   "primary_industry": "Hospitality & Travel",
   "description": "MiseHire is a free job board for hospitality professionals across Canada, featuring roles like Chef, Server, and Hotel Manager with visible salary and location details.",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/misehire.com.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/misehire.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

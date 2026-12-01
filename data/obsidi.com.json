@@ -8,7 +8,11 @@
   "primary_country": "CA",
   "primary_industry": "Technical>General Tech & IT",
   "description": "Obsidi is an inclusive community for Black tech professionals, offering mentorship, events, and job matching with 80,000+ members.",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/obsidi.com.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/obsidi.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

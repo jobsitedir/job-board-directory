@@ -8,7 +8,11 @@
   "primary_country": "US",
   "primary_industry": "Education",
   "description": "WomenInHigherEducation.com is a job board for recruiting women professionals to work in academia, serving faculty, staff, administrators, and executives since 2004.",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/womeninhighereducation.com.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/womeninhighereducation.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

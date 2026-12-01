@@ -1,5 +1,9 @@
 # Release history
 
+## 2026-12
+
+1000 websites. Added 0, changed 78, removed 0.
+
 ## 2026-11.r1
 
 1000 websites. Added 17, changed 983, removed 17.

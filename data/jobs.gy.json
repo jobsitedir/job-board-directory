@@ -8,7 +8,11 @@
   "primary_country": "GY",
   "primary_industry": "Energy & Utilities",
   "description": "Jobs.gy is a Guyana- and Caribbean-focused job platform where employers post vacancies and job seekers upload resumes and search for jobs.",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/jobs.gy.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/jobs.gy.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

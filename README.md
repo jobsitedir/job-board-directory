@@ -14,7 +14,7 @@ This selection is part of the JobSiteDir database, not a complete count of recru
 
 ## Download and use
 
-[Download this release](https://github.com/jobsitedir/job-board-directory/releases/tag/2026-11.r1) or clone this repository. Browse the categories below to open individual website JSON files. Only JSON data is distributed. See [usage](docs/usage.md), [field definitions](docs/data-dictionary.md), and [selection rules](docs/methodology.md).
+[Download this release](https://github.com/jobsitedir/job-board-directory/releases/tag/2026-12) or clone this repository. Browse the categories below to open individual website JSON files. Only JSON data is distributed. See [usage](docs/usage.md), [field definitions](docs/data-dictionary.md), and [selection rules](docs/methodology.md).
 
 ## Find more websites
 

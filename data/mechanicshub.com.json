@@ -8,7 +8,11 @@
   "primary_country": "US",
   "primary_industry": "Blue Collar & Trades",
   "description": "Mechanics Hub is a recruitment firm and job board for Diesel Mechanics and related trade professionals in North America, offering full-time direct hire positions and free…",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/mechanicshub.com.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/mechanicshub.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

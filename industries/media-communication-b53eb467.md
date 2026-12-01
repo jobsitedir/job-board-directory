@@ -1,6 +1,6 @@
 # Job boards for Media & Communication
 
-7 websites in this published selection. This is not a complete market list. Updated 2026-11.r1.
+7 websites in this published selection. This is not a complete market list. Updated 2026-12.
 
 [Browse more job boards on JobSiteDir](https://jobsitedir.com/search/Media%20%26%20Communication?utm_source=github&utm_medium=referral&utm_campaign=public-directory&utm_content=industries) · [Directory](../README.md)
 

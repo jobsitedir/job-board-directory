@@ -8,7 +8,11 @@
   "primary_country": "TR",
   "primary_industry": null,
   "description": "Jobsintr.net is an Arabic-language job board for Arabic-speaking job seekers in Turkey, listing opportunities across all Turkish provinces and over 30 specialties.",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/jobsintr.net.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/jobsintr.net.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

@@ -8,7 +8,11 @@
   "primary_country": "GB",
   "primary_industry": "Healthcare>General",
   "description": "Socialcare.co.uk is a UK specialist job board for social care professionals, connecting them with employers like the NHS, local authorities, charities, and private providers.",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/socialcare.co.uk.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/socialcare.co.uk.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

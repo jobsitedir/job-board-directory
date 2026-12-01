@@ -8,7 +8,11 @@
   "primary_country": "IN",
   "primary_industry": "Technical>General Tech & IT",
   "description": "TryRemote.com is a remote job board where employers can post positions with salary ranges in USD, region restrictions, and optional company branding, without needing an account.",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/tryremote.com.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/tryremote.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

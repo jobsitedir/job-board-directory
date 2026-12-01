@@ -8,7 +8,11 @@
   "primary_country": "GB",
   "primary_industry": null,
   "description": "DI Jobs is a UK diversity job board connecting inclusive employers with diverse talent, targeting underrepresented groups including Black, Asian, ethnic minorities, LGBTQ+…",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/dijobs.co.uk.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/dijobs.co.uk.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

@@ -8,7 +8,11 @@
   "primary_country": "US",
   "primary_industry": "Technical>General Tech & IT",
   "description": "Remotepoc.com lists jobs for remote professionals of color, featuring a tagline 'Best jobs for remote professionals of color'.",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/remotepoc.com.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/remotepoc.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

@@ -8,7 +8,11 @@
   "primary_country": "CN",
   "primary_industry": "Technical>General Tech & IT",
   "description": "Remote-China.com aggregates remote job listings from Chinese platforms like Zhaopin and BOSS直聘, using a points system to unlock links and features.",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/remote-china.com.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/remote-china.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

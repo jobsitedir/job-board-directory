@@ -8,7 +8,11 @@
   "primary_country": "GB",
   "primary_industry": "Education",
   "description": "Education Jobs is a UK job board for education professionals, offering 1-Click Apply and job alerts.",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/education-jobs.co.uk.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/education-jobs.co.uk.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

@@ -8,7 +8,11 @@
   "primary_country": "US",
   "primary_industry": null,
   "description": "Recruiter Roles is a job board built for recruiters and talent acquisition professionals, listing remote, hybrid, and in-office openings across industries like Technology,…",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/recruiterroles.com.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/recruiterroles.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

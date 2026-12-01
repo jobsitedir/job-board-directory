@@ -8,7 +8,11 @@
   "primary_country": "IN",
   "primary_industry": "Technical>General Tech & IT",
   "description": "TalentoIndia is a job platform tailored for Indian employers and job seekers, offering AI-powered matching, verified listings, and a nearby job locator.",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/talentoindia.com.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/talentoindia.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

@@ -8,7 +8,11 @@
   "primary_country": "NL",
   "primary_industry": "Real Estate",
   "description": "Makelaarsvacatures.nl is a Dutch job board exclusively for real estate agency positions across the Netherlands, featuring salary insights and a candidate registration option.",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/makelaarsvacatures.nl.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/makelaarsvacatures.nl.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

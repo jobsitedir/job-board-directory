@@ -8,7 +8,11 @@
   "primary_country": "GB",
   "primary_industry": "Design",
   "description": "Service Design Jobs is a curated job board exclusively for service design professionals, offering free browsing and applications for candidates.",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/beta.servicedesignjobs.com.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/beta.servicedesignjobs.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

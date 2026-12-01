@@ -8,7 +8,11 @@
   "primary_country": "US",
   "primary_industry": "Healthcare",
   "description": "EmployDiversity is a free job board for candidates, offering employers paid packages to attract diverse professionals through featured listings, homepage visibility, and social…",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/employdiversity.com.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/employdiversity.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

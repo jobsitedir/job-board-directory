@@ -8,7 +8,11 @@
   "primary_country": "DE",
   "primary_industry": "Healthcare",
   "description": "Pflegejobs.de is a German job board for social, medical, health, and nursing roles, part of the CareLounge community.",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/pflegejobs.de.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/pflegejobs.de.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

@@ -8,7 +8,11 @@
   "primary_country": "AU",
   "primary_industry": "Education",
   "description": "Explore Careers is a free Australian platform for young people, offering a curated jobs feed, career quiz, industry profiles, and a weekly newsletter across Australia, New…",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/explorecareers.com.au.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/explorecareers.com.au.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

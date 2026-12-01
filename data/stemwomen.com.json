@@ -8,7 +8,11 @@
   "primary_country": "GB",
   "primary_industry": "Technical>General Tech & IT",
   "description": "STEM Women is a UK-based platform hosting graduate and apprenticeship careers events for women and non-binary STEM students, with a job board for employers.",
-  "logo": null,
+  "logo": {
+    "path": "../assets/logos/stemwomen.com.webp",
+    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
+    "captured_at": null
+  },
   "screenshot": {
     "path": "../assets/screenshots/stemwomen.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
