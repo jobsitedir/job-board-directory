@@ -8,14 +8,6 @@
   "primary_country": "AR",
   "primary_industry": null,
   "description": "Agencia Yaku Jobs is a job board for finding nearby work in retail, logistics, industry, and more across Argentina, with listings in Buenos Aires and Córdoba.",
-  "logo": {
-    "path": "../assets/logos/jobs.agenciayaku.com.ar.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/jobs.agenciayaku.com.ar.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

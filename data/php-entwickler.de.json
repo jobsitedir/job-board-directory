@@ -8,14 +8,6 @@
   "primary_country": "DE",
   "primary_industry": "Technical>Software Dev/Programming",
   "description": "A German PHP community platform offering jobs, salaries, news, and tutorials for PHP developers, with a focus on Laravel, Symfony, Shopware, and WordPress.",
-  "logo": {
-    "path": "../assets/logos/php-entwickler.de.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/php-entwickler.de.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

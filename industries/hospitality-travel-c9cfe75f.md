@@ -1,6 +1,6 @@
 # Job boards for Hospitality & Travel
 
-66 websites in this published selection. This is not a complete market list. Updated 2026-12.
+66 websites in this published selection. This is not a complete market list. Updated 2027-01.
 
 [Browse more job boards on JobSiteDir](https://jobsitedir.com/search/Hospitality%20%26%20Travel?utm_source=github&utm_medium=referral&utm_campaign=public-directory&utm_content=industries) · [Directory](../README.md)
 

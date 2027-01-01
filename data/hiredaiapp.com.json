@@ -8,14 +8,6 @@
   "primary_country": "US",
   "primary_industry": "Technology>AI & Data Science",
   "description": "HiredAI is a free job platform for seekers worldwide, offering one-click applications, salary insights, and profile creation without a resume.",
-  "logo": {
-    "path": "../assets/logos/hiredaiapp.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/hiredaiapp.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

@@ -8,14 +8,6 @@
   "primary_country": "DE",
   "primary_industry": null,
   "description": "Absolventa is a German job platform connecting employers with a talent pool of over 4,000 candidate profiles, primarily serving users aged 20 to 45.",
-  "logo": {
-    "path": "../assets/logos/uno-production.absolventa.de.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/uno-production.absolventa.de.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

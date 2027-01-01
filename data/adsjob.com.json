@@ -8,14 +8,6 @@
   "primary_country": "CH",
   "primary_industry": "Hospitality & Travel",
   "description": "Adsjob.com is a European job board for gastronomy and hotel positions, offering free use for job seekers and paid employer services including pre-selection and applicant…",
-  "logo": {
-    "path": "../assets/logos/adsjob.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/adsjob.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

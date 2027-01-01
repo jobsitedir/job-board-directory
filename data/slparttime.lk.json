@@ -8,11 +8,7 @@
   "primary_country": "LK",
   "primary_industry": "Retail",
   "description": "SLParttime.lk is a free job board for part-time jobs in Sri Lanka, covering all 25 districts with no login required to apply.",
-  "logo": {
-    "path": "../assets/logos/slparttime.lk.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/slparttime.lk.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

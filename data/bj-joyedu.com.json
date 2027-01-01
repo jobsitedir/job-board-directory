@@ -8,11 +8,7 @@
   "primary_country": "CN",
   "primary_industry": "Education",
   "description": "Global Internship & Job Connect (bj-joyedu.com) is a fee-free platform for university students worldwide to find internships and jobs across 18 industries in 38 countries,…",
-  "logo": {
-    "path": "../assets/logos/bj-joyedu.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/bj-joyedu.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

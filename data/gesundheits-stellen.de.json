@@ -8,14 +8,6 @@
   "primary_country": "DE",
   "primary_industry": "Healthcare",
   "description": "Gesundheits-stellen.de is a German job board for healthcare roles, offering flat-rate subscriptions and individual ads with optional visibility upgrades.",
-  "logo": {
-    "path": "../assets/logos/gesundheits-stellen.de.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/gesundheits-stellen.de.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

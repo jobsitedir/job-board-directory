@@ -8,14 +8,6 @@
   "primary_country": "US",
   "primary_industry": "Healthcare>Research",
   "description": "NEBAALAS is a nonprofit job board and professional association for laboratory animal science professionals in New England, offering free job posting and viewing for roles in…",
-  "logo": {
-    "path": "../assets/logos/nebaalas.org.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/nebaalas.org.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

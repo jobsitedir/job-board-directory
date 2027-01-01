@@ -8,11 +8,7 @@
   "primary_country": "JP",
   "primary_industry": "Construction",
   "description": "Birumen Navi is a Japanese job support site for building maintenance, facility management, cleaning, and electrical engineering roles, offering free career counseling and…",
-  "logo": {
-    "path": "../assets/logos/birumen-navi.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/birumen-navi.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

@@ -8,14 +8,6 @@
   "primary_country": "DE",
   "primary_industry": "Media & Communication",
   "description": null,
-  "logo": {
-    "path": "../assets/logos/jobs.gn-online.de.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/jobs.gn-online.de.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

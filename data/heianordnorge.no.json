@@ -8,11 +8,7 @@
   "primary_country": "NO",
   "primary_industry": "Specialty - Other",
   "description": "Heia Nord-Norge is a recruitment agency, content agency, and job portal focused on the Northern Norway region, offering job campaigns with journalistic storytelling and a…",
-  "logo": {
-    "path": "../assets/logos/heianordnorge.no.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/heianordnorge.no.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

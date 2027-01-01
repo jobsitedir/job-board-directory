@@ -8,11 +8,7 @@
   "primary_country": "US",
   "primary_industry": "Financial Services",
   "description": "WholesalerJobs.com is a niche job board for financial wholesalers, internals, key accounts, and sales managers, affiliated with a recruiting firm since 1996.",
-  "logo": {
-    "path": "../assets/logos/wholesalerjobs.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/wholesalerjobs.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

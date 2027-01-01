@@ -8,11 +8,7 @@
   "primary_country": "FR",
   "primary_industry": "Education",
   "description": "Sartrouville-Emplois lists 936 job offers in Sartrouville and lets users create personalized email alerts that can be deleted at any time.",
-  "logo": {
-    "path": "../assets/logos/sartrouville-emplois.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/sartrouville-emplois.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

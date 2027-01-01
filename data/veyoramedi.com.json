@@ -9,9 +9,5 @@
   "primary_industry": "Healthcare",
   "description": "Veyora is a specialized medical recruitment platform for healthcare professionals and employers in the Gulf and Jordan, founded by Abdullah Ziad Abdel Karim Al-Qudah.",
   "logo": null,
-  "screenshot": {
-    "path": "../assets/screenshots/veyoramedi.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "screenshot": null
 }

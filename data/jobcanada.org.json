@@ -8,14 +8,6 @@
   "primary_country": "CA",
   "primary_industry": "Government>State & Local",
   "description": "JobCanada.org is a Canadian job board serving Ontario since 2000, offering keyword search, resume viewing, and a $25 background check service.",
-  "logo": {
-    "path": "../assets/logos/jobcanada.org.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/jobcanada.org.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

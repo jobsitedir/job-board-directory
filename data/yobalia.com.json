@@ -8,11 +8,7 @@
   "primary_country": "ES",
   "primary_industry": "Hospitality & Travel",
   "description": "Yobalia is a Spanish job portal focused on events, retail, and hospitality, offering province and category filters for job seekers.",
-  "logo": {
-    "path": "../assets/logos/yobalia.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/yobalia.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

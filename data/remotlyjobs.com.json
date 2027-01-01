@@ -8,14 +8,6 @@
   "primary_country": "US",
   "primary_industry": "Information Technology",
   "description": "Remotly is a curated remote and hybrid job board for experienced professionals, focusing on fractional and senior roles, updated daily from Singapore.",
-  "logo": {
-    "path": "../assets/logos/remotlyjobs.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/remotlyjobs.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

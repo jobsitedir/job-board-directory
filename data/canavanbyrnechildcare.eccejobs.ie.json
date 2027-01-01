@@ -8,14 +8,6 @@
   "primary_country": "IE",
   "primary_industry": "Education",
   "description": "A job board for Ireland's early years sector, operated by Canavan Byrne, offering HR and business services with no retainer fee.",
-  "logo": {
-    "path": "../assets/logos/canavanbyrnechildcare.eccejobs.ie.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/canavanbyrnechildcare.eccejobs.ie.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

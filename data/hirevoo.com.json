@@ -8,14 +8,6 @@
   "primary_country": "IN",
   "primary_industry": "Information Technology",
   "description": "Hirevoo is a job platform that uses AI to match candidates with roles, offering skill gap analysis, upskill recommendations, and a Career Accelerator with live classes and mock…",
-  "logo": {
-    "path": "../assets/logos/hirevoo.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/hirevoo.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

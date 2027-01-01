@@ -8,11 +8,7 @@
   "primary_country": "DE",
   "primary_industry": "Healthcare",
   "description": null,
-  "logo": {
-    "path": "../assets/logos/krankenpflegejobs24.de.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/krankenpflegejobs24.de.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

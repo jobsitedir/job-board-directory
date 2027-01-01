@@ -8,14 +8,6 @@
   "primary_country": "GB",
   "primary_industry": "Financial Services",
   "description": "etaxjobs is a specialist job board for tax professionals, listing current tax jobs in the UK and Ireland with features like browse filtering, wish lists, and email alerts.",
-  "logo": {
-    "path": "../assets/logos/etaxjobs.co.uk.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/etaxjobs.co.uk.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

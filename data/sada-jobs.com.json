@@ -8,14 +8,6 @@
   "primary_country": "SA",
   "primary_industry": null,
   "description": "Sada Jobs is a Saudi digital platform licensed by the Ministry of Human Resources and Social Development, specializing in attracting and recruiting Saudi talents.",
-  "logo": {
-    "path": "../assets/logos/sada-jobs.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/sada-jobs.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

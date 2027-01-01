@@ -8,14 +8,6 @@
   "primary_country": "CZ",
   "primary_industry": "Non-Profit",
   "description": "POZP is a Czech job portal exclusively for people with disabilities and the companies that employ them, offering free basic functions for both sides.",
-  "logo": {
-    "path": "../assets/logos/pozp.cz.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/pozp.cz.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

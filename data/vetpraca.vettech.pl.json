@@ -8,11 +8,7 @@
   "primary_country": "PL",
   "primary_industry": "Healthcare>Veterinary",
   "description": "Vetpraca is a Polish job portal for veterinarians and veterinary technicians, where employers can post 90-day job ads via a form.",
-  "logo": {
-    "path": "../assets/logos/vetpraca.vettech.pl.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/vetpraca.vettech.pl.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

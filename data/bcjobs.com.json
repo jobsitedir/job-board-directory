@@ -8,11 +8,7 @@
   "primary_country": "CA",
   "primary_industry": null,
   "description": "BCJobs is a job board focused on British Columbia, Canada, serving job seekers and employers since at least 2000 with categories like healthcare, trades, and technology.",
-  "logo": {
-    "path": "../assets/logos/bcjobs.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/bcjobs.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

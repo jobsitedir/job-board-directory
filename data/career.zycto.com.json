@@ -8,11 +8,7 @@
   "primary_country": null,
   "primary_industry": null,
   "description": "Career.zycto.com is a job board for hourly and entry-level roles in the US, with salary visibility and filters by location, category, skill, or experience level.",
-  "logo": {
-    "path": "../assets/logos/career.zycto.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/career.zycto.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

@@ -8,14 +8,6 @@
   "primary_country": "US",
   "primary_industry": "Technical",
   "description": "NDT.org is a job board for nondestructive testing, welding, and industrial inspection roles.",
-  "logo": {
-    "path": "../assets/logos/ndt.org.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/ndt.org.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

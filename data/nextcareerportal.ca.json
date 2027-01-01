@@ -8,11 +8,7 @@
   "primary_country": "CA",
   "primary_industry": "Technical>General Tech & IT",
   "description": "Next Career Portal is a free job board for mid-career and senior professionals, featuring part-time, freelance, consulting, and project-based roles with visible employer names…",
-  "logo": {
-    "path": "../assets/logos/nextcareerportal.ca.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/nextcareerportal.ca.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

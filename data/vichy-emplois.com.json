@@ -8,11 +8,7 @@
   "primary_country": "FR",
   "primary_industry": null,
   "description": "Vichy-emplois.com lists 1044 job offers in Vichy, France, organized by professional domain with publication dates and personalized email alerts.",
-  "logo": {
-    "path": "../assets/logos/vichy-emplois.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/vichy-emplois.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

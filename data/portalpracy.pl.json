@@ -8,14 +8,6 @@
   "primary_country": "PL",
   "primary_industry": "Blue Collar & Trades",
   "description": "PortalPracy.pl is a Polish job board where employers can post free or paid listings and job seekers can create profiles, upload CVs, and receive email alerts.",
-  "logo": {
-    "path": "../assets/logos/portalpracy.pl.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/portalpracy.pl.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

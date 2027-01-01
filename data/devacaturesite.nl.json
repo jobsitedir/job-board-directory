@@ -8,11 +8,7 @@
   "primary_country": "NL",
   "primary_industry": null,
   "description": "A Dutch job search engine that aggregates listings from multiple boards including Indeed, SimplyHired, and CareerJet, letting you search by keyword and location from one place.",
-  "logo": {
-    "path": "../assets/logos/devacaturesite.nl.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/devacaturesite.nl.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

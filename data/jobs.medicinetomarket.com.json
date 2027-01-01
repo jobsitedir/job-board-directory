@@ -8,14 +8,6 @@
   "primary_country": "US",
   "primary_industry": "Pharmaceutical",
   "description": "Medicine to Market Jobs lists 21,816 live roles in pharma and biotech, refreshed daily from employer career pages with zero promoted posts or staffing-agency spam.",
-  "logo": {
-    "path": "../assets/logos/jobs.medicinetomarket.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/jobs.medicinetomarket.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

@@ -8,11 +8,7 @@
   "primary_country": "NP",
   "primary_industry": null,
   "description": "Hunxa Global connects job seekers with employers in Nepal.",
-  "logo": {
-    "path": "../assets/logos/hunxaglobal.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/hunxaglobal.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

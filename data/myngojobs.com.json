@@ -8,14 +8,6 @@
   "primary_country": "NG",
   "primary_industry": "Non-Profit",
   "description": "MyNgoJobs.com lists NGO jobs across all Nigerian states, plus Kenya and Niger Republic, and lets employers post roles by selecting their NGO profile from a list.",
-  "logo": {
-    "path": "../assets/logos/myngojobs.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/myngojobs.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

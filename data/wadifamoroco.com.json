@@ -8,11 +8,7 @@
   "primary_country": "MA",
   "primary_industry": "Government",
   "description": "Wadifamoroco.com is a Moroccan job board founded in 2024 that posts daily public and private sector vacancies, including ANAPEC offers and international opportunities, with…",
-  "logo": {
-    "path": "../assets/logos/wadifamoroco.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/wadifamoroco.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

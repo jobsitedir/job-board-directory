@@ -8,14 +8,6 @@
   "primary_country": "AU",
   "primary_industry": "Education",
   "description": "Kinder Careers is an Australian job board exclusively for childcare professionals, offering free 14-day listings and paid $10 AUD enhanced listings.",
-  "logo": {
-    "path": "../assets/logos/kindercareers.com.au.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/kindercareers.com.au.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

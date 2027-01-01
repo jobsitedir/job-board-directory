@@ -8,14 +8,6 @@
   "primary_country": "CA",
   "primary_industry": "Non-Profit",
   "description": "Reach Hire is a nonprofit career source for Alberta, owned by the Calgary Chamber of Voluntary Organizations, listing only paid nonprofit-sector jobs.",
-  "logo": {
-    "path": "../assets/logos/reachhire.ca.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/reachhire.ca.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

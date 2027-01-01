@@ -4,7 +4,7 @@ Explore verified job boards and recruitment websites from [JobSiteDir](https://j
 
 [![Explore job boards on JobSiteDir](docs/images/jobsitedir-home.png)](https://jobsitedir.com/?utm_source=github&utm_medium=referral&utm_campaign=public-directory&utm_content=readme-screenshot)
 
-*JobSiteDir homepage screenshot. Website counts shown are a snapshot of the main directory, not the number of records in this repository.*
+*JobSiteDir homepage screenshot. The homepage counts job board and brand listings at the time of capture. This release counts individual websites.*
 
 ## What is included
 
@@ -14,7 +14,7 @@ This selection is part of the JobSiteDir database, not a complete count of recru
 
 ## Download and use
 
-[Download this release](https://github.com/jobsitedir/job-board-directory/releases/tag/2026-12) or clone this repository. Browse the categories below to open individual website JSON files. Only JSON data is distributed. See [usage](docs/usage.md), [field definitions](docs/data-dictionary.md), and [selection rules](docs/methodology.md).
+[Download this release](https://github.com/jobsitedir/job-board-directory/releases/tag/2027-01) or clone this repository. Browse the categories below to open individual website JSON files. Website records are distributed as JSON. CSV downloads for unlocked profiles are available separately on JobSiteDir. See [usage](docs/usage.md), [field definitions](docs/data-dictionary.md), and [selection rules](docs/methodology.md).
 
 ## Find more websites
 

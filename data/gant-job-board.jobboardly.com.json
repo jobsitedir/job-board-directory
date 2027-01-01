@@ -8,14 +8,6 @@
   "primary_country": "US",
   "primary_industry": "Retail",
   "description": "Gant Job Board is a general-purpose job site serving employers and job seekers across multiple industries, offering job alerts and flexible posting options.",
-  "logo": {
-    "path": "../assets/logos/gant-job-board.jobboardly.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/gant-job-board.jobboardly.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

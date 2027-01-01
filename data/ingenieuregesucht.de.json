@@ -8,14 +8,6 @@
   "primary_country": "DE",
   "primary_industry": "Engineering",
   "description": "IngenieureGesucht.de is a free German job board for engineers and technical professionals, aggregating listings from multiple sources with deduplication and offering…",
-  "logo": {
-    "path": "../assets/logos/ingenieuregesucht.de.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/ingenieuregesucht.de.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

@@ -8,11 +8,7 @@
   "primary_country": null,
   "primary_industry": "Arts & Entertainment",
   "description": "A curated job board for media and creative professionals across Africa, listing jobs, grants, fellowships, residencies, and consultancies.",
-  "logo": {
-    "path": "../assets/logos/jobs.barazalab.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/jobs.barazalab.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

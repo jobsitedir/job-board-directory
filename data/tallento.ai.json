@@ -8,14 +8,6 @@
   "primary_country": "IN",
   "primary_industry": "Education",
   "description": "Tallento.ai is an AI-powered hiring platform serving India, with plans to expand to the Middle East and Southeast Asia.",
-  "logo": {
-    "path": "../assets/logos/tallento.ai.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/tallento.ai.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

@@ -8,14 +8,6 @@
   "primary_country": null,
   "primary_industry": "Healthcare>Veterinary",
   "description": "Pet.Careers is a job board for the pet care industry, offering veterinary, grooming, retail, training, and pet health jobs with filters for salary, employment type, work type,…",
-  "logo": {
-    "path": "../assets/logos/pet.careers.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/pet.careers.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

@@ -8,14 +8,6 @@
   "primary_country": "MY",
   "primary_industry": "Design",
   "description": "Rtist is a creative job platform founded in 2018 by siblings Tony and Chloe, offering free job posting, portfolio directories, and a handpick service for hiring freelancers or…",
-  "logo": {
-    "path": "../assets/logos/rtist.co.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/rtist.co.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

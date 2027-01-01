@@ -8,11 +8,7 @@
   "primary_country": "AU",
   "primary_industry": "Education",
   "description": "Teachers On Net is an Australian education job board connecting schools with teachers and staff.",
-  "logo": {
-    "path": "../assets/logos/staging.teacherson.net.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/staging.teacherson.net.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

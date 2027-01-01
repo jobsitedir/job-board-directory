@@ -8,11 +8,7 @@
   "primary_country": "IN",
   "primary_industry": "Technical>General Tech & IT",
   "description": "hirist.tech is a tech recruitment platform powered by Naukri Talent Cloud, targeting candidates from premium colleges like IITs/NITs and covering functions from frontend to…",
-  "logo": {
-    "path": "../assets/logos/recruit.hirist.tech.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/recruit.hirist.tech.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

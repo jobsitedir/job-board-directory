@@ -8,11 +8,7 @@
   "primary_country": "GB",
   "primary_industry": null,
   "description": "SPR Search is a UK-focused job board serving regions like Greater Manchester and the West Midlands, offering job search and CV submission features.",
-  "logo": {
-    "path": "../assets/logos/sprsearch.co.uk.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/sprsearch.co.uk.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

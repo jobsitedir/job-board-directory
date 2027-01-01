@@ -8,11 +8,7 @@
   "primary_country": "AU",
   "primary_industry": "Technical>General Tech & IT",
   "description": "JobSeekerLink is an Australian recruitment platform offering AI video interviews, applicant tracking, and digital onboarding for employers in healthcare, NDIS, hospitality,…",
-  "logo": {
-    "path": "../assets/logos/jobseekerlink.com.au.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/jobseekerlink.com.au.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

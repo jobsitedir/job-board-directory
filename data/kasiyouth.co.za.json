@@ -8,11 +8,7 @@
   "primary_country": "ZA",
   "primary_industry": "Education",
   "description": "KasiYouth is a South African job search platform focused on internships, learnerships, bursaries, and graduate programmes.",
-  "logo": {
-    "path": "../assets/logos/kasiyouth.co.za.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/kasiyouth.co.za.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

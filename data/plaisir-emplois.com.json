@@ -8,14 +8,6 @@
   "primary_country": "FR",
   "primary_industry": "Government>State & Local",
   "description": "Plaisir-emplois.com lists 887 job offers in Plaisir, France, searchable by professional domain and with email alerts for personalized updates.",
-  "logo": {
-    "path": "../assets/logos/plaisir-emplois.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/plaisir-emplois.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

@@ -8,14 +8,6 @@
   "primary_country": "CA",
   "primary_industry": "Cybersecurity",
   "description": "A national Canadian technology talent platform listing jobs in cybersecurity, AI, software engineering, and more, with free job posts for cybersecurity roles as of October 2025.",
-  "logo": {
-    "path": "../assets/logos/canadiancybersecurityjobs.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/canadiancybersecurityjobs.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

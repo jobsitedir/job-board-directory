@@ -8,11 +8,7 @@
   "primary_country": "JP",
   "primary_industry": "Technical>General Tech & IT",
   "description": "J-Meets is a Japanese job site operated by Altius Link, specializing in call center roles across the Kanto region for contract, part-time, temporary, and full-time positions.",
-  "logo": {
-    "path": "../assets/logos/j-meets.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/j-meets.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

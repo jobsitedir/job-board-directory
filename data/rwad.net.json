@@ -8,11 +8,7 @@
   "primary_country": "SA",
   "primary_industry": "Government",
   "description": "Rwad.net is a free job-posting site for Saudi nationals, listing roles by type (e.g., government, engineering) and city, with a specific policy for women's job ads.",
-  "logo": {
-    "path": "../assets/logos/rwad.net.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/rwad.net.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

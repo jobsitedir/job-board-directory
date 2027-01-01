@@ -8,11 +8,7 @@
   "primary_country": "GB",
   "primary_industry": "Transportation",
   "description": "Rail Recruiter is a jobs board exclusively for the rail industry, currently listing 597 live jobs across Belgium, France, Ireland, and the United Kingdom.",
-  "logo": {
-    "path": "../assets/logos/railrecruiter.co.uk.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/railrecruiter.co.uk.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

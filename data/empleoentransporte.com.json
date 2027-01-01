@@ -8,11 +8,7 @@
   "primary_country": "ES",
   "primary_industry": "Transportation",
   "description": "Empleoentransporte.com aggregates job listings from major transport fleets in Spain, linking to external application pages like LinkedIn and company career sites.",
-  "logo": {
-    "path": "../assets/logos/empleoentransporte.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/empleoentransporte.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

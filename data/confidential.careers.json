@@ -8,14 +8,6 @@
   "primary_country": "US",
   "primary_industry": null,
   "description": "Confidential Careers is a global job board listing opportunities across 16 countries and 15 categories, with free browsing and paid plans starting at $25/month.",
-  "logo": {
-    "path": "../assets/logos/confidential.careers.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/confidential.careers.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

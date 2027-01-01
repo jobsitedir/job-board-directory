@@ -8,11 +8,7 @@
   "primary_country": "NL",
   "primary_industry": "Security & Clearance",
   "description": "Jobs in Security is a niche job site for security professionals in the Netherlands, offering job placement with homepage visibility, alerts, and multi-site distribution.",
-  "logo": {
-    "path": "../assets/logos/jobsinsecurity.nl.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/jobsinsecurity.nl.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

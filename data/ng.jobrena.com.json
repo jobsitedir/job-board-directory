@@ -8,14 +8,6 @@
   "primary_country": "NG",
   "primary_industry": null,
   "description": "JobRena Nigeria is a country-specific job marketplace for Nigeria, featuring verified employers and direct on-platform applications.",
-  "logo": {
-    "path": "../assets/logos/ng.jobrena.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/ng.jobrena.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

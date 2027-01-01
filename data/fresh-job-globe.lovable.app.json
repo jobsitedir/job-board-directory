@@ -9,9 +9,5 @@
   "primary_industry": null,
   "description": "Fresh Job Globe is an Arabic job platform covering six countries, with a dedicated section for entry-level roles and new graduates.",
   "logo": null,
-  "screenshot": {
-    "path": "../assets/screenshots/fresh-job-globe.lovable.app.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "screenshot": null
 }

@@ -8,11 +8,7 @@
   "primary_country": "KH",
   "primary_industry": "Education",
   "description": "Opportunity Hub Cambodia is a job website focused on internship opportunities across various career fields in Cambodia.",
-  "logo": {
-    "path": "../assets/logos/opportunityhubcambodia.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/opportunityhubcambodia.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

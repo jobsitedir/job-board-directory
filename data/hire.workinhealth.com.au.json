@@ -8,11 +8,7 @@
   "primary_country": "AU",
   "primary_industry": "Healthcare>General",
   "description": "WorkinHealth is a job board for Australia's health sector, offering AI-powered ad creation, compliance tools, and multi-board posting.",
-  "logo": {
-    "path": "../assets/logos/hire.workinhealth.com.au.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/hire.workinhealth.com.au.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

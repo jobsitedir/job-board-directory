@@ -8,14 +8,6 @@
   "primary_country": "US",
   "primary_industry": "Healthcare>Rehab Medicine",
   "description": "A job board connecting employers with therapists in the Herman & Wallace network.",
-  "logo": {
-    "path": "../assets/logos/hermanwallace.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/hermanwallace.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

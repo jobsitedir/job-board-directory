@@ -8,14 +8,6 @@
   "primary_country": "US",
   "primary_industry": "Technical",
   "description": "GEO CAREERS is a job board for GIS, remote sensing, surveying, and geospatial software roles, offering candidate filters by skill, seniority, and salary.",
-  "logo": {
-    "path": "../assets/logos/geo-careers.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/geo-careers.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

@@ -8,14 +8,6 @@
   "primary_country": "KZ",
   "primary_industry": "Education",
   "description": "EduHire is a Kazakhstan-focused job platform connecting teachers with schools, colleges, and education centers.",
-  "logo": {
-    "path": "../assets/logos/eduhire.kz.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/eduhire.kz.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

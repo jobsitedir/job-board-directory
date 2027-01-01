@@ -8,14 +8,6 @@
   "primary_country": "ZM",
   "primary_industry": null,
   "description": "Zambia Job Alerts is a job board for Zambia with over 13,000 published vacancies, offering filtering by category, job type, keywords, and location, plus CV and cover letter tools.",
-  "logo": {
-    "path": "../assets/logos/wp.zambiajobalerts.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/wp.zambiajobalerts.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

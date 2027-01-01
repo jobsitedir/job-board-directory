@@ -8,14 +8,6 @@
   "primary_country": "DE",
   "primary_industry": "Hospitality & Travel",
   "description": "Hoga.jobs is a German job platform where over 6,500 companies post openings, offering distance-based filters from 5 km to 100 km.",
-  "logo": {
-    "path": "../assets/logos/hoga.jobs.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/hoga.jobs.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

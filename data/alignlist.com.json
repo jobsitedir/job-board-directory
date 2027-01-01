@@ -8,14 +8,6 @@
   "primary_country": "US",
   "primary_industry": "Technology>AI & Data Science",
   "description": "AlignList is a community-driven job board and discussion platform for AI trainers worldwide, featuring salary-visible remote and onsite roles with geographic and language…",
-  "logo": {
-    "path": "../assets/logos/alignlist.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/alignlist.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

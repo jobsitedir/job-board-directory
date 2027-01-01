@@ -8,14 +8,6 @@
   "primary_country": "MV",
   "primary_industry": "Hospitality & Travel",
   "description": "Career Maldives is a Maldivian job board offering free and paid job posting plans, CV database access, and job alerts for job seekers.",
-  "logo": {
-    "path": "../assets/logos/career-maldives.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/career-maldives.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

@@ -8,14 +8,6 @@
   "primary_country": "DE",
   "primary_industry": "Construction",
   "description": "Baustellen.jobs is a German-language job board focused on construction industry positions, listing over 6,500 companies as references.",
-  "logo": {
-    "path": "../assets/logos/baustellen.jobs.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/baustellen.jobs.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

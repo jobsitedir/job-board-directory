@@ -8,14 +8,6 @@
   "primary_country": "CA",
   "primary_industry": "Government",
   "description": "Wayfinder is a free Yukon job and training website built specifically for Yukon First Nations people, featuring local postings, funding info, and cultural events.",
-  "logo": {
-    "path": "../assets/logos/wayfinderyukon.ca.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/wayfinderyukon.ca.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

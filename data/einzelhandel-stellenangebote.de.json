@@ -9,9 +9,5 @@
   "primary_industry": "Retail",
   "description": "A specialized German job board for retail professionals, managers, and career changers, listing 25 current offers across 24 cities with free search and application.",
   "logo": null,
-  "screenshot": {
-    "path": "../assets/screenshots/einzelhandel-stellenangebote.de.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "screenshot": null
 }

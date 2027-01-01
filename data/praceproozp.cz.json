@@ -8,11 +8,7 @@
   "primary_country": "CZ",
   "primary_industry": "Blue Collar & Trades",
   "description": "Práce pro OZP is a Czech job board for people with disabilities (OZP/ZPS), currently listing 1,658 offers with region filters and salary details.",
-  "logo": {
-    "path": "../assets/logos/praceproozp.cz.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/praceproozp.cz.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

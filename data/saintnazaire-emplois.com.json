@@ -8,14 +8,6 @@
   "primary_country": "FR",
   "primary_industry": "Aviation & Aerospace",
   "description": "SaintNazaire-Emplois.com is a job board focused on Saint-Nazaire, France, listing 4,553 offers and allowing users to create email alerts for personalized job updates.",
-  "logo": {
-    "path": "../assets/logos/saintnazaire-emplois.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/saintnazaire-emplois.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

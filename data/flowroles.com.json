@@ -8,14 +8,6 @@
   "primary_country": null,
   "primary_industry": "Technical>Web",
   "description": "Flowroles is a job board for Webflow developers and designers, with listings in India, the US, Germany, and remote worldwide.",
-  "logo": {
-    "path": "../assets/logos/flowroles.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/flowroles.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

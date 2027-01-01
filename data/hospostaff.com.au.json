@@ -8,14 +8,6 @@
   "primary_country": "AU",
   "primary_industry": "Hospitality & Travel",
   "description": "Hospo Staff is a dedicated hospitality job board for Australia, covering all states and territories with roles in cafés, restaurants, pubs, bars, hotels, clubs, and venues.",
-  "logo": {
-    "path": "../assets/logos/hospostaff.com.au.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/hospostaff.com.au.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

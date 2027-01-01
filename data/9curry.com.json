@@ -8,14 +8,6 @@
   "primary_country": "IN",
   "primary_industry": null,
   "description": "Govt & private job notifications, admit cards, results and answer keys — updated daily since 2017.",
-  "logo": {
-    "path": "../assets/logos/9curry.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/9curry.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

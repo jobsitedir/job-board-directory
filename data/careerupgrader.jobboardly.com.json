@@ -8,14 +8,6 @@
   "primary_country": "US",
   "primary_industry": "Financial Services>General",
   "description": "CareerUpgrader is a job board serving job seekers and employers, with listings in Finance, IT, Operations, and Sales.",
-  "logo": {
-    "path": "../assets/logos/careerupgrader.jobboardly.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/careerupgrader.jobboardly.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

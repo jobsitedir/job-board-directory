@@ -8,14 +8,6 @@
   "primary_country": "DE",
   "primary_industry": "Hospitality & Travel",
   "description": "Gastgewerbe.jobs is a German job board for the hospitality industry, focusing on gastronomy and hotel positions, operated by Busche Verlagsgesellschaft mbH in Dortmund.",
-  "logo": {
-    "path": "../assets/logos/gastgewerbe.jobs.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/gastgewerbe.jobs.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

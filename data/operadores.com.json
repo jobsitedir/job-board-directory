@@ -8,14 +8,6 @@
   "primary_country": "MX",
   "primary_industry": "Transportation",
   "description": "Operadores.com is a Mexican job platform for tractor-trailer drivers, chauffeurs, and transport operators.",
-  "logo": {
-    "path": "../assets/logos/operadores.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/operadores.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

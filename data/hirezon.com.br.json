@@ -8,14 +8,6 @@
   "primary_country": "BR",
   "primary_industry": "Blue Collar & Trades",
   "description": "Hirezon is a Brazilian job platform connecting candidates with major companies through a human-driven process, offering filters by location, salary, and contract type.",
-  "logo": {
-    "path": "../assets/logos/hirezon.com.br.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/hirezon.com.br.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

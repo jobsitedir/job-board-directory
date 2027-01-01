@@ -8,11 +8,7 @@
   "primary_country": "SA",
   "primary_industry": null,
   "description": "Kadr (كادر) is a Saudi digital recruitment platform connecting job seekers with employers, with jobs published through the Ektefa HR system to ensure authenticity.",
-  "logo": {
-    "path": "../assets/logos/cadre.sa.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/cadre.sa.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

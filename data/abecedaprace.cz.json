@@ -8,14 +8,6 @@
   "primary_country": "CZ",
   "primary_industry": null,
   "description": "Abecedaprace.cz lists over 40,000 job offers across all regions of the Czech Republic, allowing job seekers to search without registration and employers to post ads for free…",
-  "logo": {
-    "path": "../assets/logos/abecedaprace.cz.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/abecedaprace.cz.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

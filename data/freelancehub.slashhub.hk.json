@@ -8,14 +8,6 @@
   "primary_country": "HK",
   "primary_industry": "Technology>AI & Data Science",
   "description": "FreelanceHub is a Hong Kong-based freelance marketplace with AI-powered matching, escrow protection, and an AI workspace for clients and freelancers.",
-  "logo": {
-    "path": "../assets/logos/freelancehub.slashhub.hk.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/freelancehub.slashhub.hk.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

@@ -8,14 +8,6 @@
   "primary_country": "CA",
   "primary_industry": "Healthcare",
   "description": "PhysiotherapyJobsCanada is a dedicated job board for physiotherapists and rehab clinics across Canada, covering physiotherapy, chiropractor, occupational therapy, and RMT roles.",
-  "logo": {
-    "path": "../assets/logos/physiotherapyjobscanada.ca.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/physiotherapyjobscanada.ca.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

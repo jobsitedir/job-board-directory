@@ -8,11 +8,7 @@
   "primary_country": "SE",
   "primary_industry": "Hospitality & Travel",
   "description": "Chefsjobb.nu aggregates 9,199 chef and executive job listings, serving job seekers in Sweden.",
-  "logo": {
-    "path": "../assets/logos/chefsjobb.nu.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/chefsjobb.nu.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

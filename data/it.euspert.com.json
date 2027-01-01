@@ -8,11 +8,7 @@
   "primary_country": "IT",
   "primary_industry": null,
   "description": "Euspert is an Italian job board listing over 132,718 ads, offering 30-day postings with optional renewal and CV database filtering by location, degree, experience, and job…",
-  "logo": {
-    "path": "../assets/logos/it.euspert.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/it.euspert.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

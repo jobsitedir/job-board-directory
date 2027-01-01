@@ -8,14 +8,6 @@
   "primary_country": "FR",
   "primary_industry": "Aviation & Aerospace",
   "description": "A local job board listing 585 offers in Tremblay-en-France, France, with email alerts and CV upload for recruiter contact.",
-  "logo": {
-    "path": "../assets/logos/tremblay-en-france-emplois.fr.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/tremblay-en-france-emplois.fr.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

@@ -8,11 +8,7 @@
   "primary_country": "ID",
   "primary_industry": "Government",
   "description": "Lokerlembaga.com lists job openings from Indonesian government institutions, including ministries and the National Police.",
-  "logo": {
-    "path": "../assets/logos/lokerlembaga.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/lokerlembaga.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

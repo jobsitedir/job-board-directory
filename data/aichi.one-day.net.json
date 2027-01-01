@@ -8,11 +8,7 @@
   "primary_country": "JP",
   "primary_industry": "Hospitality & Travel",
   "description": "One-Day.net is a free job site for Japan's service industry, focused on Aichi Prefecture, with pre-reviewed postings and permanent free listings for employers.",
-  "logo": {
-    "path": "../assets/logos/aichi.one-day.net.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/aichi.one-day.net.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

@@ -8,11 +8,7 @@
   "primary_country": "BR",
   "primary_industry": "Blue Collar & Trades",
   "description": "Vagas RS Online is a free job portal for Rio Grande do Sul, Brazil, connecting candidates and employers without acting as a recruitment agency.",
-  "logo": {
-    "path": "../assets/logos/vagasrsonline.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/vagasrsonline.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

@@ -8,11 +8,7 @@
   "primary_country": "CZ",
   "primary_industry": null,
   "description": "A job portal listing vacancies in the Karlovy Vary region of the Czech Republic, including part-time roles, positions for people with disabilities, and fresh graduate…",
-  "logo": {
-    "path": "../assets/logos/karlovarsko.pracevkraji.cz.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/karlovarsko.pracevkraji.cz.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

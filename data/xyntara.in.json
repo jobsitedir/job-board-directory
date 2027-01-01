@@ -8,11 +8,7 @@
   "primary_country": "IN",
   "primary_industry": "Technical>General Tech & IT",
   "description": "Xyntara is an Indian job portal and recruitment platform offering free AI-powered resume tools, ATS scoring, and interview feedback for job seekers.",
-  "logo": {
-    "path": "../assets/logos/xyntara.in.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/xyntara.in.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

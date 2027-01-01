@@ -8,11 +8,7 @@
   "primary_country": "GT",
   "primary_industry": null,
   "description": "BuscandoChance is a job board for Guatemala and Latin America, offering free job posting during its opening period and filters by country, city, modality, contract type, and…",
-  "logo": {
-    "path": "../assets/logos/buscandochance.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/buscandochance.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

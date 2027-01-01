@@ -8,14 +8,6 @@
   "primary_country": "PH",
   "primary_industry": "Education",
   "description": "OJT Connect is a free platform connecting young Filipino talents with verified internships, featuring smart matching to course and skills, and tracking applications in one place.",
-  "logo": {
-    "path": "../assets/logos/ojtconnect.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/ojtconnect.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

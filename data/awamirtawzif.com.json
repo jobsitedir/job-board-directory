@@ -8,11 +8,7 @@
   "primary_country": "SA",
   "primary_industry": "Government",
   "description": "Awamir Tawzif is a job posting platform for government, private, and military jobs in Saudi Arabia, with a specialized team available around the clock for electronic service…",
-  "logo": {
-    "path": "../assets/logos/awamirtawzif.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/awamirtawzif.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

@@ -8,14 +8,6 @@
   "primary_country": "CN",
   "primary_industry": "Government>State & Local",
   "description": "Guangdong Talent Recruitment Network (gdrc.org.cn) is a professional job platform serving Guangdong province, offering online recruitment, education certification, and career…",
-  "logo": {
-    "path": "../assets/logos/gdrc.org.cn.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/gdrc.org.cn.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

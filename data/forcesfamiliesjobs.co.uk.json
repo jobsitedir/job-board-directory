@@ -8,14 +8,6 @@
   "primary_country": "GB",
   "primary_industry": "Military Transition",
   "description": "Forces Families Jobs is a free careers platform for family members of currently serving UK personnel, run by the tri-Service Families Federations.",
-  "logo": {
-    "path": "../assets/logos/forcesfamiliesjobs.co.uk.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/forcesfamiliesjobs.co.uk.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

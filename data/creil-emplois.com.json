@@ -8,11 +8,7 @@
   "primary_country": "FR",
   "primary_industry": "Education",
   "description": "Creil-emplois.com lists 1365 job offers in Creil and nearby towns like Senlis and Chantilly, with email alerts and location details.",
-  "logo": {
-    "path": "../assets/logos/creil-emplois.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/creil-emplois.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

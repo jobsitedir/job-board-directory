@@ -8,11 +8,7 @@
   "primary_country": "DE",
   "primary_industry": "Technical>General Tech & IT",
   "description": "Jobortunity.ai aggregates jobs from LinkedIn and over 50 ATS systems, updated hourly, with filters by industry, city, visa sponsorship, and more.",
-  "logo": {
-    "path": "../assets/logos/jobortunity.ai.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/jobortunity.ai.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

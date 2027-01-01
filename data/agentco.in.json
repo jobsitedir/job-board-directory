@@ -8,14 +8,6 @@
   "primary_country": "IN",
   "primary_industry": "Information Technology",
   "description": "Scout is an AI job-search agent for Indian job seekers that searches 19 countries' listings, scores roles against your résumé, tailors it per job, and can apply for you.",
-  "logo": {
-    "path": "../assets/logos/agentco.in.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/agentco.in.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

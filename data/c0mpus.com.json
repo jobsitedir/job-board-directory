@@ -8,11 +8,7 @@
   "primary_country": "JP",
   "primary_industry": "Education",
   "description": "COMPUS is a Japanese job site for remote, paid long-term internships (3+ months) targeting local (non-Tokyo) students, with listings across all 47 prefectures and overseas.",
-  "logo": {
-    "path": "../assets/logos/c0mpus.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/c0mpus.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

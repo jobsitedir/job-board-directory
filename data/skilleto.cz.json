@@ -8,14 +8,6 @@
   "primary_country": "CZ",
   "primary_industry": "Information Technology",
   "description": "Skilleto is a free AI-powered job portal for Czech job seekers that shows a match score for each job, sorts results by fit rather than ads, and requires all listings to include…",
-  "logo": {
-    "path": "../assets/logos/skilleto.cz.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/skilleto.cz.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }

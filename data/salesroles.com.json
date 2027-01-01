@@ -8,11 +8,7 @@
   "primary_country": "GB",
   "primary_industry": "Sales & Business Development",
   "description": "SalesRoles is a UK-based job board focused exclusively on sales jobs, offering CV registration, job alerts, and paid employer postings from £70+VAT.",
-  "logo": {
-    "path": "../assets/logos/salesroles.com.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
+  "logo": null,
   "screenshot": {
     "path": "../assets/screenshots/salesroles.com.webp",
     "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",

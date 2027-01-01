@@ -8,14 +8,6 @@
   "primary_country": null,
   "primary_industry": "Technical",
   "description": "Jobico is a direct-hiring platform for IT professionals and companies, featuring AI-powered natural-language search, anonymous browsing, and a success-fee pricing model.",
-  "logo": {
-    "path": "../assets/logos/jobico.io.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  },
-  "screenshot": {
-    "path": "../assets/screenshots/jobico.io.webp",
-    "notice": "Logos and website screenshots are provided for identification and reference. Rights belong to their respective owners. Their inclusion does not imply endorsement.",
-    "captured_at": null
-  }
+  "logo": null,
+  "screenshot": null
 }
